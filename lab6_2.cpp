@@ -31,8 +31,10 @@ double pythagoras(double xcomp, double ycomp)
 
 void showResult(double result_vec_length, double result_vec_direction)
 {
-    cout << "Length of the resultant vector =" << result_vec_length << endl
-         << "Direction of the resultant vector (deg) =" << result_vec_direction;
+    cout << "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n";
+    cout << "Length of the resultant vector = " << result_vec_length << endl
+         << "Direction of the resultant vector (deg) = " << result_vec_direction << endl;
+    cout << "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%";
 }
 
 int main()
